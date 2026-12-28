@@ -44,7 +44,7 @@ git push origin main
 ## 修改销售页
 
 销售页正文在 `templates/index.html`，改完后重新构建、推送。成交链接在 `templates/base.html`、`templates/index.html`、`templates/article.html` 中统一为
-`https://www.kufaka.com/item/14wnrf`，更换商品时全局替换这一处。
+`https://www.kufaka.com/item/vxhf27`，更换商品时全局替换这一处。
 
 ## 域名
 
