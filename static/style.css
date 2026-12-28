@@ -1,0 +1,151 @@
+/* 生煎.cn 站点样式 */
+:root{
+  --ink:#241a15;
+  --ink-soft:#5c4a40;
+  --paper:#fdf8f1;
+  --paper-2:#f6ece0;
+  --line:#e4d5c3;
+  --brand:#8a2c18;
+  --brand-2:#c4471f;
+  --gold:#b8802c;
+  --shadow:0 10px 30px rgba(94,60,34,.10);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,sans-serif;
+  font-size:17px;
+  line-height:1.75;
+}
+img{max-width:100%}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.btn{
+  display:inline-block;padding:14px 30px;border-radius:999px;font-weight:700;
+  border:1px solid transparent;transition:transform .15s ease,box-shadow .15s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:linear-gradient(180deg,#c4471f,#8a2c18);color:#fff;box-shadow:0 8px 22px rgba(138,44,24,.28)}
+.btn-ghost{border-color:var(--brand);color:var(--brand);background:transparent}
+
+/* 头部 */
+.site-head{
+  position:sticky;top:0;z-index:20;
+  background:rgba(253,248,241,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{font-family:"Songti SC","Noto Serif SC",serif;font-size:24px;font-weight:800;color:var(--ink);letter-spacing:.04em}
+.brand span{color:var(--brand-2);font-size:15px;margin-left:2px}
+.site-nav{display:flex;align-items:center;gap:26px;font-size:15px}
+.site-nav a{color:var(--ink-soft)}
+.buy-mini{background:var(--brand);color:#fff !important;padding:8px 18px;border-radius:999px;font-weight:600}
+
+/* 首屏 */
+.hero{padding:64px 0 40px;background:
+  radial-gradient(900px 380px at 84% -10%, #f3d9c4 0%, rgba(243,217,196,0) 62%),
+  var(--paper);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.eyebrow{display:inline-block;font-size:13px;letter-spacing:.18em;color:var(--gold);font-weight:700;margin-bottom:14px}
+.hero h1{font-family:"Songti SC","Noto Serif SC",serif;font-size:44px;line-height:1.25;margin:0 0 18px;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand-2)}
+.hero p.lead{font-size:18px;color:var(--ink-soft);margin:0 0 26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero-note{font-size:14px;color:var(--ink-soft);margin-top:14px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow)}
+.fact b{display:block;font-size:26px;font-family:"Songti SC",serif;color:var(--brand)}
+.fact span{font-size:13px;color:var(--ink-soft)}
+
+/* 侧边资料卡 */
+.pack{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:var(--shadow)}
+.pack h2{font-size:20px;margin:0 0 6px}
+.pack .sub{font-size:14px;color:var(--ink-soft);margin:0 0 18px}
+.pack ul{margin:0 0 20px;padding-left:1.1em;color:var(--ink-soft);font-size:15px}
+.pack li{margin-bottom:8px}
+.pack .price-line{display:flex;align-items:baseline;gap:8px;margin-bottom:14px}
+.pack .price-line strong{font-size:15px;color:var(--ink)}
+.pack .btn{width:100%;text-align:center}
+.pack .safe{font-size:12.5px;color:var(--ink-soft);margin-top:10px;text-align:center}
+
+/* 区块 */
+section.band{padding:64px 0;border-top:1px solid var(--line)}
+section.band.alt{background:var(--paper-2)}
+.sec-head{max-width:720px;margin-bottom:34px}
+.sec-head h2{font-family:"Songti SC",serif;font-size:32px;margin:0 0 10px}
+.sec-head p{color:var(--ink-soft);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 10px;font-size:19px}
+.card p{margin:0;color:var(--ink-soft);font-size:15.5px}
+.num{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--paper-2);color:var(--brand);align-items:center;justify-content:center;font-weight:700;margin-bottom:12px}
+
+/* 清单 */
+.cat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-bottom:16px;box-shadow:var(--shadow)}
+.cat h3{margin:0 0 4px;font-size:19px}
+.cat .count{font-size:13px;color:var(--gold);font-weight:700;letter-spacing:.06em}
+.cat ul{margin:12px 0 0;padding-left:1.15em;color:var(--ink-soft);font-size:15px;columns:2;column-gap:32px}
+.cat li{margin-bottom:6px;break-inside:avoid}
+
+/* 适合谁 */
+.who{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.who div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.who b{display:block;margin-bottom:4px}
+.who span{color:var(--ink-soft);font-size:15px}
+
+/* 文章 */
+.home-posts{display:grid;gap:14px;margin-top:8px}
+.home-post{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+.home-post strong{display:block;font-size:17px;color:var(--ink);margin-bottom:4px}
+.home-post span{font-size:14.5px;color:var(--ink-soft)}
+.post-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:18px;box-shadow:var(--shadow)}
+.post-card h3{margin:0 0 6px;font-size:21px}
+.post-card h3 a{color:var(--ink)}
+.post-card p{margin:0;color:var(--ink-soft)}
+.post-date{font-size:13px;color:var(--gold);letter-spacing:.04em;margin-bottom:8px !important}
+
+/* 常见问题 */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+.faq summary{cursor:pointer;font-weight:600}
+.faq details p{margin:10px 0 0;color:var(--ink-soft);font-size:15.5px}
+
+/* 正文页 */
+.article-head{padding:52px 0 26px;border-bottom:1px solid var(--line);background:var(--paper-2)}
+.article-head h1{font-family:"Songti SC",serif;font-size:36px;line-height:1.32;margin:0 0 12px}
+.article-head .meta{color:var(--ink-soft);font-size:14px}
+.article-body{padding:38px 0 30px;max-width:760px;margin:0 auto}
+.article-body h2{font-family:"Songti SC",serif;font-size:26px;margin:38px 0 12px;padding-left:12px;border-left:4px solid var(--brand-2)}
+.article-body h3{font-size:20px;margin:26px 0 8px}
+.article-body p{margin:0 0 16px}
+.article-body ul,.article-body ol{margin:0 0 18px;padding-left:1.3em}
+.article-body li{margin-bottom:8px}
+.article-body blockquote{margin:0 0 18px;padding:12px 18px;background:var(--paper-2);border-left:3px solid var(--gold);color:var(--ink-soft)}
+.cta-box{background:linear-gradient(160deg,#8a2c18,#c4471f);color:#fff;border-radius:18px;padding:28px;margin:36px 0}
+.cta-box h3{margin:0 0 8px;font-size:22px;color:#fff}
+.cta-box p{margin:0 0 18px;color:rgba(255,255,255,.88);font-size:15.5px}
+.cta-box .btn{background:#fff;color:var(--brand);box-shadow:none}
+.related{border-top:1px solid var(--line);padding-top:22px;margin-top:8px}
+.related h3{font-size:16px;margin:0 0 10px}
+.related ul{margin:0;padding-left:1.2em}
+
+/* 尾部 */
+.site-foot{background:#2a1a12;color:#f1e3d6;padding:46px 0 32px;text-align:center}
+.site-foot .btn-primary{background:linear-gradient(180deg,#d95a2b,#a5341a);box-shadow:none}
+.foot-note{font-size:13px;color:#c9b2a2;max-width:640px;margin:22px auto 8px;line-height:1.7}
+.foot-copy{font-size:12.5px;color:#9c8474;margin:0}
+
+@media(max-width:860px){
+  .hero{padding:44px 0 28px}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero h1{font-size:33px}
+  .grid-3,.who{grid-template-columns:1fr}
+  .cat ul{columns:1}
+  .article-head h1{font-size:28px}
+  .site-nav{gap:16px;font-size:14px}
+  .brand{font-size:21px}
+}
