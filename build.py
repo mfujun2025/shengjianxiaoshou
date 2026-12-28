@@ -7,7 +7,7 @@ import markdown
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = 'https://xn--dux74f.cn'
-BUY = 'https://www.kufaka.com/item/14wnrf'
+BUY = 'https://www.kufaka.com/item/vxhf27'
 CONTENT_DIR = os.path.join(ROOT, 'content', 'articles')
 TPL_DIR = os.path.join(ROOT, 'templates')
 ART_DIR = os.path.join(ROOT, 'articles')
